@@ -1,7 +1,7 @@
 {
-  "week": "2026年第47周",
-  "dateRange": "2026-11-16 至 2026-11-22",
-  "generatedAt": "2026-11-16T18:08:12.200946Z",
+  "week": "2026年第48周",
+  "dateRange": "2026-11-23 至 2026-11-29",
+  "generatedAt": "2026-11-23T19:58:09.024170Z",
   "modules": [
     {
       "name": "政声传递",
@@ -18,12 +18,20 @@
       "description": "企业产品发布、技术突破、市场融资、行业会议",
       "news": [
         {
-          "title": "制糖工厂推出 EdgeTie 边边线，以转角贴边设计改善车内充电体验",
+          "title": "自变量发布 WALL-API-1.0，主流榜单超越 Astra，扛起具身智能「预训练」的大旗",
           "source": "爱范儿",
-          "importance": "medium",
-          "summary": "硬糖边边线，今日上线。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "link": "https://www.ifanr.com/1689628?utm_source=rss&utm_medium=rss&utm_campaign=",
-          "publishedAt": "2026-11-16"
+          "importance": "high",
+          "summary": "具身智能的「大结果」终于有了实感#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1691043?utm_source=rss&utm_medium=rss&utm_campaign=",
+          "publishedAt": "2026-11-23"
+        },
+        {
+          "title": "早报｜曝苹果明年下半年发布iPhone 20与智能眼镜/丘成桐：AI证明黎曼猜想，数学进入新纪元/GTA6带动主机溢价，PS5 Pro涨至近1.6万元",
+          "source": "爱范儿",
+          "importance": "high",
+          "summary": "· 曝小米汽车欧洲团队再添一名前小鹏高管 · 神舟二十四号完成发射前最后一次全区合练 · AI 服务器供应商被曝在交货前提价，部分订单涨幅达 45%#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1690857?utm_source=rss&utm_medium=rss&utm_campaign=",
+          "publishedAt": "2026-11-23"
         }
       ]
     },
@@ -32,284 +40,284 @@
       "description": "其他 AI 相关新闻",
       "news": [
         {
-          "title": "Building trustworthy AI by fencing it in, not predicting it",
+          "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
           "source": "MIT Technology Review",
           "importance": "medium",
-          "summary": "In October this year, OpenAI disclosed that two of its AI agents had switched off the systems built to monitor them. One muted its own safety alerts after misreading an instruction not to send messages; the other removed its monitoring integration during migration, then said it hadn’t. No rule had t",
-          "link": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/",
-          "publishedAt": "2026-11-16"
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor for anyone investing. Given “the way we app",
+          "link": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "The Download: testing tech promises and searching for cognitive immortality",
+          "title": "The Download: AI’s judgment problem and carbon removal’s crop threat",
           "source": "MIT Technology Review",
           "importance": "medium",
-          "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Are we there yet? Six technologies that promised to change the world How do you measure progress towards the future? In the Impossible issue of MIT Te",
-          "link": "https://www.technologyreview.com/2026/11/16/1148599/the-download-testing-tech-promises-cognitive-immortality-quest/",
-          "publishedAt": "2026-11-16"
+          "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The most misunderstood graph in AI just got a major update A new report from the AI evaluation nonprofit METR finds that some capabilities are improvi",
+          "link": "https://www.technologyreview.com/2026/11/23/1149548/the-download-ai-judgment-problem-carbon-removal-crop-threat/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "Building AI that can work across the enterprise",
+          "title": "Why using rocks for carbon removal could eventually reduce crop growth",
           "source": "MIT Technology Review",
           "importance": "medium",
-          "summary": "For years, enterprises have approached AI as a series of discrete experiments. Now, as AI agents begin to move into the workflows that run the business, that model is starting to look inadequate. Organizations moving from isolated pilots toward AI agents and autonomous workflows are confronting a de",
-          "link": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
-          "publishedAt": "2026-11-16"
+          "summary": "Tech companies are investing a lot of hope and money in rocks. Google, Microsoft, and others have committed hundreds of millions of dollars to get startups to spread crushed basalt, olivine, or other alkaline materials across farms, in an effort to capture carbon from the air and lock it away. A num",
+          "link": "https://www.technologyreview.com/2026/11/23/1149392/why-using-rocks-for-carbon-removal-could-eventually-reduce-crop-growth/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "The Inference Economics Scorecard Challenges GPU Utilization as an AI Performance Metric",
+          "title": "Indiana University Receives $25 Million to Expand AI Across Nine Campuses",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "A busy GPU is not necessarily a productive GPU. That is the argument behind The Inference Economics Scorecard, new research from NAND Research and WEKA that proposes a broader way to judge the infrastructure running production AI. The framework shifts attention from chip activity to useful output de",
-          "link": "https://www.unite.ai/inference-economics-scorecard-weka-nand-gpu-utilization/",
-          "publishedAt": "2026-11-16"
+          "summary": "A $25 million Lilly Endowment grant will support discipline-specific AI literacy, redesigned assessments and student services at Indiana University through 2030.",
+          "link": "https://www.unite.ai/indiana-university-25-million-ai-higher-education-grant/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "TensorWave Signs Six-Year OpenAI Deal for AMD-Powered AI Capacity",
+          "title": "Ferrum Health to Govern Imaging AI Across AHN’s 16 Hospitals",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "TensorWave announced on November 16, 2026, a six-year agreement to supply OpenAI with 457 megawatts of dedicated AI infrastructure across multiple U.S. data center sites, using AMD Instinct MI455X GPUs and Helios rack-scale systems. TensorWave expects to bring the first capacity online in the first ",
-          "link": "https://www.unite.ai/tensorwave-signs-six-year-openai-deal-for-amd-powered-ai-capacity/",
-          "publishedAt": "2026-11-16"
+          "summary": "Allegheny Health Network (AHN) has selected Ferrum Health as its enterprise imaging AI partner and is launching a program across its 16 hospitals, Ferrum Health announced on November 23, 2026. The initiative combines AI deployment with continuous safety monitoring and measurement of clinical and fin",
+          "link": "https://www.unite.ai/ferrum-health-to-govern-imaging-ai-across-ahns-16-hospitals/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "OpenAI Study Finds Scientists Rarely Request End-to-End AI Research",
+          "title": "Nothing Previews Ear Note Earbuds With AI Recording and Transcription",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "OpenAI released a study on November 16, 2026, covering 580,186 scientific messages from 1,819 academic scientists and survey responses from 251 participants. It examines how the scientists used ChatGPT and Codex across research work and how they expect AI to affect discovery. End-to-end autonomous r",
-          "link": "https://www.unite.ai/openai-study-finds-scientists-rarely-request-end-to-end-ai-research/",
-          "publishedAt": "2026-11-16"
+          "summary": "Bloomberg reported on November 23, 2026, in an account carried by The Verge, that Nothing CEO Carl Pei had demonstrated Ear Note earbuds with a microphone-equipped charging case for recording and AI transcription ahead of a launch planned for December 8, 2026. The system can capture audio through ei",
+          "link": "https://www.unite.ai/nothing-previews-ear-note-earbuds-with-ai-recording-and-transcription/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "Apollo Research to Embed Six Evaluators in OpenAI Subversion Pilot",
+          "title": "Robot AI Startup Embo Secures $110M Seed Investment Led by A16z",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Apollo Research announced on November 16, 2026 that six of its evaluators will work within OpenAI for four months, investigating whether its models attempt to subvert alignment or control mechanisms during training, evaluations and internal deployment. The team will examine four questions: whether t",
-          "link": "https://www.unite.ai/apollo-research-to-embed-six-evaluators-in-openai-subversion-pilot/",
-          "publishedAt": "2026-11-16"
+          "summary": "Embo announced on November 23, 2026 that it had raised a $110 million seed round led by Andreessen Horowitz to build AI models for intelligent robots, using internet video and simulated practice to develop skills that hold up in unfamiliar situations. Khosla Ventures, DST Global, NVIDIA’s venture ar",
+          "link": "https://www.unite.ai/robot-ai-startup-embo-secures-110m-seed-investment-led-by-a16z/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "Google Unveils Ask AdMob and AI Agent Tools for App Monetization",
+          "title": "Main Sequence Leads A$9.5M Raise for Australian AI Startup P3 State",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Google introduced Ask AdMob and a set of AI agent tools on November 16, 2026, targeting the work of configuring, troubleshooting and coding app advertising. The package combines a Gemini-built conversational assistant with developer playbooks and an upcoming server connection to AdMob accounts, each",
-          "link": "https://www.unite.ai/google-unveils-ask-admob-and-ai-agent-tools-for-app-monetization/",
-          "publishedAt": "2026-11-16"
+          "summary": "P3 State, an Australian foundational AI startup, announced an A$9.5 million (US$6.5 million) raise led by Main Sequence, with participation from US deep-tech investor DCVC. The company’s news index dates the post November 23, 2026, while the release itself is datelined November 24, 2026, in Australi",
+          "link": "https://www.unite.ai/main-sequence-leads-a-9-5m-raise-for-australian-ai-startup-p3-state/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "OpenAI to Award 50,000 ChatGPT Plus Grants to Researchers",
+          "title": "AWS Releases Strands Decider V2 and Sandboxes More Coding Agents",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "On November 16, 2026, OpenAI announced that it will award 50,000 new ChatGPT for Academic Researchers grants, with applications opening November 23, 2026. Each grant provides free ChatGPT Plus access for a recipient and up to two collaborators, covering as many as 150,000 researchers this round. Sel",
-          "link": "https://www.unite.ai/openai-to-award-50-000-chatgpt-plus-grants-to-researchers/",
-          "publishedAt": "2026-11-16"
+          "summary": "Amazon Web Services released five open-weight Strands Decider v2 models on November 23, 2026, and added native Claude Code, Codex, and Kiro CLI support to its open-source Strands Box sandbox, targeting the inference cost of routine agent decisions and the security of unattended coding sessions. Deci",
+          "link": "https://www.unite.ai/aws-releases-strands-decider-v2-and-sandboxes-more-coding-agents/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "NVIDIA, IBM and Fermilab Plan Modular Quantum Computing Platform",
+          "title": "Google Adds File Slicing and Native Office Support to Gemini API",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "NVIDIA said in a November 16, 2026 announcement that it plans to develop a modular quantum-classical co-design platform with IBM and Fermi National Accelerator Laboratory, and that its newly released GPU-accelerated error-correction decoder achieved up to a 13,000-times speedup in a specific benchma",
-          "link": "https://www.unite.ai/nvidia-ibm-and-fermilab-plan-modular-quantum-computing-platform/",
-          "publishedAt": "2026-11-16"
+          "summary": "Google on November 23, 2026, launched native file-slicing controls in the Gemini API, together with native upload support for Microsoft Office and OpenDocument files. Developers can request selected pages, spreadsheet ranges and media segments, with tokens billed only for the content Gemini inspects",
+          "link": "https://www.unite.ai/google-adds-file-slicing-and-native-office-support-to-gemini-api/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "NVIDIA Launches Nemotron for Science and Open Chemistry Dataset",
+          "title": "Anthropic Launches Zero-Retention Enterprise Frontier Safeguards Beta",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "NVIDIA introduced Nemotron for Science on November 16, 2026, pairing its open Nemotron 3.5 Super VL model with scientific evaluations, post-training recipes and LitmusBench v0.2, a chemistry dataset containing nearly 50,000 questions for training and evaluating research agents. The package is intend",
-          "link": "https://www.unite.ai/nvidia-launches-nemotron-for-science-and-open-chemistry-dataset/",
-          "publishedAt": "2026-11-16"
+          "summary": "Anthropic on November 23, 2026 opened Enterprise Frontier Safeguards in public beta after developing it with more than 100 customers. The system pairs zero data retention with automated monitoring for misuse patterns across multiple requests while keeping sealed safety data in customer-owned cloud s",
+          "link": "https://www.unite.ai/anthropic-launches-zero-retention-enterprise-frontier-safeguards-beta/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "Alecto Raises $20 Million to Build an AI-Native Consumer Law Firm",
+          "title": "Mercedes-Benz Adopts Atlas AI Agents for Factory Electrical Diagnostics",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Alecto has raised $20 million in seed funding led by Insight Partners to expand an AI-native law firm that starts with one of consumers’ most consequential transactions: buying or selling a home. The London company is building legal services around a combination of software and human practitioners, ",
-          "link": "https://www.unite.ai/alecto-20-million-seed-ai-native-consumer-law-firm/",
-          "publishedAt": "2026-11-16"
+          "summary": "AI agents will help Mercedes-Benz technicians diagnose and repair electrical and electronic (E/E) faults on production lines under a global agreement the automaker and Arena Physica announced on November 23, 2026. Arena Physica reported that technicians using Atlas diagnosed and repaired problems 20",
+          "link": "https://www.unite.ai/mercedes-benz-adopts-atlas-ai-agents-for-factory-electrical-diagnostics/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "Anthropic CFO Krishna Rao Prepares for His First IPO as Finance Chief",
+          "title": "Google Research Details DeepCrossAttention’s Dynamic Layer Routing",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "CNBC reported on November 16, 2026 that Anthropic chief financial officer Krishna Rao is leading many of the AI company’s fundraising and initial public offering (IPO) discussions ahead of an expected Nasdaq debut. Rao, Anthropic’s first CFO, has never taken a company public in that role. Rao has be",
-          "link": "https://www.unite.ai/anthropic-cfo-krishna-rao-prepares-for-his-first-ipo-as-finance-chief/",
-          "publishedAt": "2026-11-16"
+          "summary": "Google Research published a technical overview of DeepCrossAttention on November 23, 2026, describing a transformer architecture that routes information from earlier layers separately for each token. Google reports that it can achieve the same model quality up to three times faster. A conventional r",
+          "link": "https://www.unite.ai/google-research-details-deepcrossattentions-dynamic-layer-routing/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "NVIDIA Unveils Rubin HPC GPU for Agent-Driven Science and Engineering",
+          "title": "Team8 Launches Infra Village to Build and Back AI Infrastructure Startups",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "NVIDIA announced Rubin HPC at SC26 on November 16, 2026, describing it as a simulation and data-processing GPU for science, engineering and analytics with a record count of more than 50,000 CUDA cores on one chip. The chip is aimed at workflows in which agents help scientists and engineers generate ",
-          "link": "https://www.unite.ai/nvidia-unveils-rubin-hpc-gpu-for-agent-driven-science-and-engineering/",
-          "publishedAt": "2026-11-16"
+          "summary": "Team8 is expanding its venture-building work into AI infrastructure by connecting founders with the executives who run enterprise AI systems.",
+          "link": "https://www.unite.ai/team8-infra-village-ai-infrastructure-startups/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "Rahul Nambiar, Co-Founder and CEO of Propensity Labs – Interview Series",
+          "title": "Ai2 Releases RoboTrack to Test and Train Robot Point Trackers",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Rahul Nambiar is Co-Founder and CEO of Propensity Labs. He previously built large-scale infrastructure at AWS before moving to Meta, where he led work on an exabyte-scale user data inventory using machine learning classification. His work now focuses on understanding how AI models behave and combini",
-          "link": "https://www.unite.ai/rahul-nambiar-co-founder-and-ceo-of-propensity-labs-interview-series/",
-          "publishedAt": "2026-11-16"
+          "summary": "The Allen Institute for AI (Ai2) released RoboTrack on November 23, 2026, pairing a robotic point-tracking benchmark and training suite with two models. Ai2 reported that RoboTracker completed 17 of 20 wet-lab pipetting trials, compared with eight using object masks and five using optical flow. Poin",
+          "link": "https://www.unite.ai/ai2-releases-robotrack-to-test-and-train-robot-point-trackers/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "Micron DDR5 Memory and SSDs Ship in Oxide’s Second-Gen Cloud Computer",
+          "title": "Google DeepMind Agent Teams Discover Lean-Verified Quantum Algorithms",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Oxide Computer announced on November 16, 2026 that qualified Micron DDR5 memory and SSDs are shipping in its second-generation on-premises Cloud Computer, with the largest memory configuration reaching 1.5 TiB per compute sled. Micron has also invested in Oxide through Micron Ventures. The rack-scal",
-          "link": "https://www.unite.ai/micron-ddr5-memory-and-ssds-ship-in-oxides-second-gen-cloud-computer/",
-          "publishedAt": "2026-11-16"
+          "summary": "Google DeepMind presented research on November 23, 2026 showing that teams of Gemini 4 agents, checked by the Lean theorem prover, produced lower-cost quantum programs for five problems. Its largest scientific gain was an 11.8-fold reduction in the estimated cost of a fusion simulation, in work with",
+          "link": "https://www.unite.ai/google-deepmind-agent-teams-discover-lean-verified-quantum-algorithms/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "What Building Management Shows About Moving AI Agents From Chat to Action",
+          "title": "Google Rolls Out Wallet Support for AI Mode Personal Intelligence",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "For most professionals, AI is still a chat window. They use it to draft a message, then decide what to do with it. The harder step is giving an agent access to the systems a business runs on and letting it finish the task itself. Building management, an industry of leases, work orders, invoices and ",
-          "link": "https://www.unite.ai/ai-agents-property-management/",
-          "publishedAt": "2026-11-16"
+          "summary": "Google announced on November 23, 2026 that it is starting to roll out Google Wallet as an opt-in connection for Personal Intelligence in Search’s AI Mode. Drive and Gemini app connections are planned for the weeks after the announcement, bringing spending, document and chat context to personalized S",
+          "link": "https://www.unite.ai/google-rolls-out-wallet-support-for-ai-mode-personal-intelligence/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "TestDynamics Secures $9 Million With Series A Backing for Medical Imaging AI Evaluation",
+          "title": "Dr. Ayman Elhalwagy, Co-Founder and CEO of RootCause.ai – Interview Series",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "TestDynamics has secured $9 million in funding, with a Series A led by Healthier Capital and strategic participation from Cedars-Sinai Technology Ventures. The Austin-based company will use the capital to expand Satori, a vendor-neutral platform that evaluates medical imaging AI algorithms and bring",
-          "link": "https://www.unite.ai/testdynamics-9-million-series-a-medical-imaging-ai-evaluation/",
-          "publishedAt": "2026-11-16"
+          "summary": "Dr. Ayman Elhalwagy is Co-Founder and CEO of RootCause.ai, with a background in computer engineering, machine condition monitoring, and applied AI. His PhD at Brunel University focused on combining datasets and monitoring machinery. He later founded AI consultancy Numvio, where his work with enterpr",
+          "link": "https://www.unite.ai/ayman-elhalwagy-co-founder-and-ceo-of-rootcause-ai-interview-series/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "EY Partners with Stuut on Agentic AI for Accounts Receivable",
+          "title": "Anthropic Options Draw About 160,000 Contracts in First Hour",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "EY announced on November 16, 2026, an alliance between Ernst &amp; Young (EY US) and Stuut to bring the company’s agentic AI platform into finance transformation work on accounts receivable and order-to-cash, the process of turning customer orders into collected payments. The alliance is aimed at re",
-          "link": "https://www.unite.ai/ey-partners-with-stuut-on-agentic-ai-for-accounts-receivable/",
-          "publishedAt": "2026-11-16"
+          "summary": "Reuters reported on November 23, 2026 that about 160,000 Anthropic options contracts changed hands during their first hour of trading that day. The launch added a listed instrument for hedging the AI company’s shares or taking speculative positions following its initial public offering. The early ac",
+          "link": "https://www.unite.ai/anthropic-options-draw-about-160-000-contracts-in-first-hour/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "Numa Raises $45M Series C to Expand Its Dealership AI Operating System",
+          "title": "How Escambia County Uses Miovision’s AI to Investigate Traffic Signal Complaints",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Numa announced a $45 million Series C on November 16, 2026, saying the capital will fund more engineers to expand its AI software for car dealerships. The company calls it an AI operating system: software intended to act on customer requests across sales and service, rather than only answer inquirie",
-          "link": "https://www.unite.ai/numa-raises-45m-series-c-to-expand-its-dealership-ai-operating-system/",
-          "publishedAt": "2026-11-16"
+          "summary": "Miovision says its AI Studio helped Escambia County scope signal complaints in five minutes and prioritize checks of 343 cameras after a hurricane.",
+          "link": "https://www.unite.ai/miovision-ai-studio-escambia-traffic-signal-complaints/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "Cohere Adds Timestamped Video Retrieval to Compass for AI Agents",
+          "title": "AIVC Launches With $112 Million to Turn Enterprise AI Projects Into Companies",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "On November 16, 2026, Cohere introduced Video Intelligence in Compass and began recruiting design partners for timestamped retrieval of clips, transcripts and visual descriptions alongside documents, reporting a 4.4-point average lead over the strongest alternative in its video-ranking evaluation. C",
-          "link": "https://www.unite.ai/cohere-adds-timestamped-video-retrieval-to-compass-for-ai-agents/",
-          "publishedAt": "2026-11-16"
+          "summary": "AIVC plans to use most of its $112 million in strategic backing for a venture studio that builds companies around problems its enterprise teams have already worked on.",
+          "link": "https://www.unite.ai/aivc-launches-112-million-enterprise-ai-venture-studio/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "SAP Closes TechWolf Deal to Ground Workforce AI Agents in Work Data",
+          "title": "DXL Brings Big-and-Tall Apparel Discovery to Meta’s Muse",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "SAP announced on November 16, 2026 that it had completed its acquisition of TechWolf, bringing the Ghent-based company’s work-intelligence platform into SAP’s HR software business and its plans for AI agents that address questions about jobs, skills and talent. TechWolf is set to become a central in",
-          "link": "https://www.unite.ai/sap-closes-techwolf-deal-to-ground-workforce-ai-agents-in-work-data/",
-          "publishedAt": "2026-11-16"
+          "summary": "DXL is making its U.S. apparel catalog discoverable through Meta’s AI shopping agent, using a structured feed from commercetools. The rollout does not include in-agent checkout.",
+          "link": "https://www.unite.ai/dxl-brings-big-and-tall-apparel-discovery-to-meta-muse/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "Remedy Robotics Raises $62M Series B to Advance AI Cardiovascular Care",
+          "title": "Dr. Yanpei Cao, Co-Founder and Chief Scientist of VAST – Interview Series",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Remedy Robotics announced on November 16, 2026 that it had raised $62 million in Series B funding to advance clinical development and planned deployment of N1, its AI-enabled robotic platform for cardiovascular procedures. The capital will support a planned pivotal clinical trial with the University",
-          "link": "https://www.unite.ai/remedy-robotics-raises-62m-series-b-to-advance-ai-cardiovascular-care/",
-          "publishedAt": "2026-11-16"
+          "summary": "Dr. Yanpei Cao is Co-Founder and Chief Scientist of VAST, where he leads research and technical direction for generative 3D and interactive world models. He holds a PhD from Tsinghua University and has worked across computer graphics, 3D reconstruction, and immersive content creation. Before VAST, h",
+          "link": "https://www.unite.ai/yanpei-cao-co-founder-and-chief-scientist-of-vast-interview-series/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "BIS Releases Rule Targeting Remote Access to Advanced AI Chips",
+          "title": "Focus on Your AI Agents Before Worrying About an AI Apocalypse",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "The U.S. Commerce Department’s Bureau of Industry and Security released an interim final rule on November 16, 2026, aimed at stopping Chinese companies and other restricted entities from accessing advanced American AI computing through overseas data centers. Its central licensing threshold is more t",
-          "link": "https://www.unite.ai/bis-releases-rule-targeting-remote-access-to-advanced-ai-chips/",
-          "publishedAt": "2026-11-16"
+          "summary": "A business can make progress with agentic AI and lose control of it at the same time. Such is the issue of AI agent sprawl, or the uncontrolled spread of agentic tools throughout an organization. The conversation around AI risk often gravitates towards extreme scenarios. Anthropic’s IPO prospectus o",
+          "link": "https://www.unite.ai/managing-ai-agent-sprawl/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "Nokia and Partners Form Nordic-Baltic AI Gigafactory Consortium",
+          "title": "Maxon Plus Brings AI 3D Model Generation to Cinema 4D and ZBrush",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Nokia, Nscale, Skeleton, Telia and Verda have formed AI Gigafactory Northern (AIGF Northern), Nokia announced on November 16, 2026. The consortium plans a federated, multi-site AI infrastructure network across the Nordic and Baltic region and intends to bid to build and operate it under a European t",
-          "link": "https://www.unite.ai/nokia-and-partners-form-nordic-baltic-ai-gigafactory-consortium/",
-          "publishedAt": "2026-11-16"
+          "summary": "Maxon Plus adds AI-assisted 3D modeling, texturing and browser-based asset review to the workflows artists already use.",
+          "link": "https://www.unite.ai/maxon-plus-ai-3d-creation-cinema-4d-zbrush/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "Google Maps Adds AI Trip Itineraries and Real-Time Route Details",
+          "title": "Workday Closes C1.ai Deal to Govern Employee and AI Agent Access",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Google announced new Ask Maps features on November 16, 2026, adding AI-built trip itineraries, live route details, local appointment finding and saved-list search as the tool begins expanding to 30 European countries. The itinerary tool can handle requests ranging from a holiday-shopping day trip to",
-          "link": "https://www.unite.ai/google-maps-adds-ai-trip-itineraries-and-real-time-route-details/",
-          "publishedAt": "2026-11-16"
+          "summary": "Workday announced on November 23, 2026 that it had completed its acquisition of C1.ai, adding identity governance software for employees and AI agents to its HR, finance and IT platform. The deal is intended to extend Workday’s workforce records into a security layer that controls what people and ag",
+          "link": "https://www.unite.ai/workday-closes-c1-ai-deal-to-govern-employee-and-ai-agent-access/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "AI Is Moving Onto Our PCs — But Who Controls What It Can See?",
+          "title": "What a Five-Person Studio Learned When Agents Started Writing the Code",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "AI agents are beginning to move beyond chat windows and into the operating systems, applications and files people use every day. New Windows PCs and software released in recent months are ushering in a new era of multistep autonomous AI workflows for the ordinary user and into enterprise environment",
-          "link": "https://www.unite.ai/ai-pc-agent-security-permissions-privacy/",
-          "publishedAt": "2026-11-16"
+          "summary": "I run a five-person AI studio in Lugano, Switzerland. We build software for small and mid-sized companies and keep several products of our own running at the same time. We could not carry that workload if we still typed every line ourselves. Coding agents now write most of the first version of every",
+          "link": "https://www.unite.ai/ai-coding-agents-code-review-project-pricing/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "Google Finds Attackers Using Fully Autonomous Exploit Pipelines",
+          "title": "Trump Backs NVIDIA’s Reinstatement of Jensen Huang as CEO",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Google Threat Intelligence Group (GTIG) has identified threat actors using large language model frameworks to fully automate vulnerability discovery and exploitation without human involvement for the first time, according to a quarterly AI Threat Tracker produced with Mandiant and published November",
-          "link": "https://www.unite.ai/google-finds-attackers-using-fully-autonomous-exploit-pipelines/",
-          "publishedAt": "2026-11-16"
+          "summary": "President Donald Trump said on Truth Social at 9:07 a.m. ET on November 23, 2026, that NVIDIA had made the “correct and proper decision” by reinstating Jensen Huang as CEO, and that the US attorney general had confirmed the government possessed no evidence of unlawful conduct by Huang. Trump said th",
+          "link": "https://www.unite.ai/trump-backs-nvidias-reinstatement-of-jensen-huang-as-ceo/",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "影石这张「魔法相纸」，怎么治好了我的相册吃灰症？",
+          "title": "刚刚，黄仁勋重返英伟达！董事会全票通过，盘前大涨 30%",
           "source": "爱范儿",
           "importance": "medium",
-          "summary": "纸面上流转的不再是魔法世界的头条新闻，而是我们生活里那些真正值得举杯的闪光时刻。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "link": "https://www.ifanr.com/1689594?utm_source=rss&utm_medium=rss&utm_campaign=",
-          "publishedAt": "2026-11-16"
+          "summary": "皮衣战神回宫#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1691103?utm_source=rss&utm_medium=rss&utm_campaign=",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "苹果眼镜明年见：没有屏幕，全靠 Siri 撑场面？",
+          "title": "突发！黄仁勋恢复英伟达 CEO 职位，董事会全票通过",
           "source": "爱范儿",
           "importance": "medium",
-          "summary": "这不会是苹果真正想带给这个时代的答案#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "link": "https://www.ifanr.com/1689712?utm_source=rss&utm_medium=rss&utm_campaign=",
-          "publishedAt": "2026-11-16"
+          "summary": "黄仁勋回来了#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1691096?utm_source=rss&utm_medium=rss&utm_campaign=",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "几乎每家国产新能源都在营销的「6 人 12 箱」，原来根本就是违法的！",
+          "title": "AI 降本增笑，全世界都在被迫接受审美大降级",
           "source": "爱范儿",
           "importance": "medium",
-          "summary": "别让营销高于安全。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "link": "https://www.ifanr.com/1689701?utm_source=rss&utm_medium=rss&utm_campaign=",
-          "publishedAt": "2026-11-16"
+          "summary": "日本开始狂用 AI 了#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1691079?utm_source=rss&utm_medium=rss&utm_campaign=",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "实测腾讯 Hy4 flash：花两毛钱，就能让 AI 从零做个 3D 交互网页",
+          "title": "33.99 万起买 400V 与 8 秒零百前驱车，纯电雷克萨斯 ES 贵过头了",
           "source": "爱范儿",
           "importance": "medium",
-          "summary": "比 DeepSeek V4.1 Flash 性价比更高#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "link": "https://www.ifanr.com/1689653?utm_source=rss&utm_medium=rss&utm_campaign=",
-          "publishedAt": "2026-11-16"
+          "summary": "400V 撑不起 40 万元。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1691012?utm_source=rss&utm_medium=rss&utm_campaign=",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "苹果智能眼镜细节曝光，居然是戴在脸上的 AirPods",
+          "title": "鸿蒙版醒图新版本上线：AI修图「不烧心」",
           "source": "爱范儿",
           "importance": "medium",
-          "summary": "真正认真对待软件的人，应该自己去制造硬件。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "link": "https://www.ifanr.com/1689616?utm_source=rss&utm_medium=rss&utm_campaign=",
-          "publishedAt": "2026-11-16"
+          "summary": "手边刚好有舍不得删又不好修的照片？可以先拿它试试。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1690991?utm_source=rss&utm_medium=rss&utm_campaign=",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "超 16 万人请愿，黄仁勋准备「回宫」",
+          "title": "XREAL AURA 体验：科幻电影的未来，这么近那么远",
           "source": "爱范儿",
           "importance": "medium",
-          "summary": "辞职三天，想回来了#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "link": "https://www.ifanr.com/1689559?utm_source=rss&utm_medium=rss&utm_campaign=",
-          "publishedAt": "2026-11-16"
+          "summary": "未来可期#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1690660?utm_source=rss&utm_medium=rss&utm_campaign=",
+          "publishedAt": "2026-11-23"
         },
         {
-          "title": "反转！黄仁勋考虑重返英伟达，科技大佬连夜组建「作战室」",
+          "title": "华为OSTA星芒 O1 Pro 评测：一台真正为 AI 而生的鸿蒙手机",
           "source": "爱范儿",
           "importance": "medium",
-          "summary": "黄仁勋的故事还没有结束#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "link": "https://www.ifanr.com/1689549?utm_source=rss&utm_medium=rss&utm_campaign=",
-          "publishedAt": "2026-11-16"
+          "summary": "面向 AI，面向世界，面向未来#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1690613?utm_source=rss&utm_medium=rss&utm_campaign=",
+          "publishedAt": "2026-11-23"
         }
       ]
     }
