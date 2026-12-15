@@ -1,7 +1,7 @@
 {
-  "week": "2026年第50周",
-  "dateRange": "2026-12-07 至 2026-12-13",
-  "generatedAt": "2026-12-07T21:34:56.881191Z",
+  "week": "2026年第51周",
+  "dateRange": "2026-12-14 至 2026-12-20",
+  "generatedAt": "2026-12-15T04:42:47.230999Z",
   "modules": [
     {
       "name": "政声传递",
@@ -18,20 +18,52 @@
       "description": "企业产品发布、技术突破、市场融资、行业会议",
       "news": [
         {
-          "title": "国产大模型的天花板，不该由英伟达决定",
+          "title": "早报｜DeepSeek V4.1 Flash更新，昇腾参与训练/OpenAI推出Skydive：开口就能操作Mac/苹果国行AI正式上线",
           "source": "爱范儿",
-          "importance": "medium",
-          "summary": "国产大模型的上限，不该由英伟达决定#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "link": "https://www.ifanr.com/1699315?utm_source=rss&utm_medium=rss&utm_campaign",
-          "publishedAt": "2026-12-07"
+          "importance": "low",
+          "summary": "· 法拉第未来拟整体出售汽车业务，贾跃亭称辜负了投资人的信任 · 豆包手机助手将下线系统级智能体服务，努比亚客服回应两款手机补偿方案 · 希捷未来四个季度的机械硬盘产能已售罄#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1701326?utm_source=rss&utm_medium=rss&utm_campaign",
+          "publishedAt": "2026-12-15"
         },
         {
-          "title": "体量直逼 ET7！全新 ET5T 越级归来，旅行车正在成为主流",
+          "title": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
+          "source": "爱范儿",
+          "importance": "high",
+          "summary": "一个 DeepSeek 已经足够让世界惊讶，而中国 AI 更大的想象空间，在于源源不断地创造出比今天的 DeepSeek 更强大的模型。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1701279?utm_source=rss&utm_medium=rss&utm_campaign",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "title": "AI 视频模型太多不会选？OiiOii 模型竞技场做了个「大众点评」",
           "source": "爱范儿",
           "importance": "medium",
-          "summary": "一台面向主流市场的拳头产品。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "link": "https://www.ifanr.com/1699139?utm_source=rss&utm_medium=rss&utm_campaign",
-          "publishedAt": "2026-12-07"
+          "summary": "别再问哪个 AI 视频模型最强了#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1701115?utm_source=rss&utm_medium=rss&utm_campaign",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "title": "谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外",
+          "source": "爱范儿",
+          "importance": "medium",
+          "summary": "让真正的创作者给 AI 视频打分！#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1700917?utm_source=rss&utm_medium=rss&utm_campaign",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "title": "领克 900L 上市，28.98 万元的七座大车，装下了一家人，也装下了这个品牌的十年",
+          "source": "爱范儿",
+          "importance": "medium",
+          "summary": "成家，立业。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1700814?utm_source=rss&utm_medium=rss&utm_campaign",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "title": "早报｜苹果明年新品曝光，智能眼镜、四曲面iPhone或将亮相/充电宝乘机新规拟收紧，仅有3C或不够/OiiOii推出视频模型「大众点评」",
+          "source": "爱范儿",
+          "importance": "medium",
+          "summary": "· OpenAI 公开 12 篇数学手稿，提交 abc 猜想等难题的证明 · 国家发改委将应对 AI 对就业的影响列入 2027 年工作部署 · 11 月国内手机出货量同比下滑三成#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1700774?utm_source=rss&utm_medium=rss&utm_campaign",
+          "publishedAt": "2026-12-14"
         }
       ]
     },
@@ -40,260 +72,348 @@
       "description": "其他 AI 相关新闻",
       "news": [
         {
-          "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+          "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+          "source": "Ars Technica",
+          "importance": "medium",
+          "summary": "The NemesIIS fallout is still very much in play.",
+          "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "title": "The AI clone economy",
           "source": "MIT Technology Review",
           "importance": "medium",
-          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor",
-          "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-          "publishedAt": "2026-12-07"
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New",
+          "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+          "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
           "source": "MIT Technology Review",
           "importance": "medium",
-          "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he ",
-          "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
-          "publishedAt": "2026-12-07"
+          "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. ",
+          "link": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+          "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
           "source": "MIT Technology Review",
           "importance": "medium",
-          "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to system",
-          "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-          "publishedAt": "2026-12-07"
+          "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st",
+          "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "Reflection AI Completes Pretraining for 839B-Parameter Beam 2",
+          "title": "ABB Robotics Opens OmniCore Robots to AI Control and Model Training",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Reflection AI announced the completion of Beam 2 pretraining on December 8, 2026. Beam 2 Base has 839 billion total parameters and 39 billion active parameters in a sparse mixture-of-experts design, while midtraining and post-training are still underway. The model was pretrained on 30.7 trillion tok",
-          "link": "https://www.unite.ai/reflection-ai-completes-pretraining-for-839b-parameter-beam-2/",
-          "publishedAt": "2026-12-07"
+          "summary": "ABB Robotics has launched OmniCore RobotDriver, a client library that lets external software control supported OmniCore-powered industrial robots and cobots and record motion data for training AI models. Announced in Zurich on December 15, 2026, the product gives physical-AI developers native C++ an",
+          "link": "https://www.unite.ai/abb-robotics-opens-omnicore-robots-to-ai-control-and-model-training/",
+          "publishedAt": "2026-12-15"
         },
         {
-          "title": "Suno Plans Human-Authored Badges and Private Song Liner Notes",
+          "title": "Thinking Machines Lab Adds Zero-Mismatch RL Training to Tinker",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Suno announced on December 7, 2026, that it will introduce “Liner Notes” and a human-authored badge in the coming weeks, giving creators optional ways to document and signal the human work behind songs made with its technology. Only songs whose human creative contribution reaches a verifiable minimu",
-          "link": "https://www.unite.ai/suno-plans-human-authored-badges-and-private-song-liner-notes/",
-          "publishedAt": "2026-12-07"
+          "summary": "Tinker users can now train most supported models with zero trainer-sampler mismatch at no additional cost, Thinking Machines Lab announced on December 14, 2026. The capability, called KL0, makes trainer and sampler outputs bitwise identical, ensuring identical logprobs for every token when both side",
+          "link": "https://www.unite.ai/thinking-machines-lab-adds-zero-mismatch-rl-training-to-tinker/",
+          "publishedAt": "2026-12-15"
         },
         {
-          "title": "Color Raises $12.5M in Total Funding and Opens AI Assistant to All",
+          "title": "Battery Ventures Puts Cloud Backlog at $1.8 Trillion as AI Spending Climbs",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Color co-founder Kevin Jiang announced on December 7, 2026 that the startup had raised $12.5 million to build its proactive AI assistant and had opened the product to everyone. The amount is total funding to date, not the size of a separately identified new round; Jiang named NFX as lead investor, w",
-          "link": "https://www.unite.ai/color-raises-12-5m-in-total-funding-and-opens-ai-assistant-to-all/",
-          "publishedAt": "2026-12-07"
+          "summary": "Amazon, Microsoft and Google ended September with roughly $1.8 trillion in contracted revenue still to recognize, even after the three companies spent $526 billion on capital expenditures over the preceding 12 months, according to Battery Ventures’ 2026 State of AI. The commitments give cloud provid",
+          "link": "https://www.unite.ai/battery-ventures-state-of-ai-2026-cloud-backlog-agent-economics/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "Claude Code Access Raised Project Starts Without Clear Paper Gains",
+          "title": "Aspen Digital Finds Businesses Are Underestimating the Post-Quantum Transition",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Anthropic researchers reported on December 7, 2026, that quantitative social scientists given two months of free Claude Max accounts and a Claude Code tutorial started 14% more empirical research projects over six months than a control group. The randomized trial found no statistically detectable ga",
-          "link": "https://www.unite.ai/claude-code-access-raised-project-starts-without-clear-paper-gains/",
-          "publishedAt": "2026-12-07"
+          "summary": "Business leaders are underestimating the work needed to move to post-quantum cryptography, and some are waiting for their suppliers to do it for them. That was a recurring finding in Aspen Digital’s interviews with more than 50 leaders and specialists, published December 14. People inside some organ",
+          "link": "https://www.unite.ai/aspen-digital-q-day-cryptography-emergency-playbook/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "Alibaba’s HappyWan Arrives on Fal With 45-Second AI Video Generation",
+          "title": "Zoomlogi Raises $28 Million to Keep Critical Medical Shipments on Track",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "fal launched Alibaba’s HappyWan on its platform on December 7, 2026, offering up to 45 seconds of video in one pass with dialogue, music and sound. The release pairs that longer scene length with reference controls and five workflows spanning generation, editing and extension, giving creators more t",
-          "link": "https://www.unite.ai/alibabas-happywan-arrives-on-fal-with-45-second-ai-video-generation/",
-          "publishedAt": "2026-12-07"
+          "summary": "A gene therapy shipment was supposed to fly. When a hurricane threatened its route, the logistics team switched it to a ground courier before the flight was canceled. The medicine hadn’t moved yet, but a decision that might otherwise have come too late had already been made. That is the kind of inte",
+          "link": "https://www.unite.ai/zoomlogi-28-million-ai-critical-medical-shipments/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "Vance Urges Congress to Strengthen AI Chip Export Controls",
+          "title": "OpenAI Rolls Out Skydive for Faster Computer Control on macOS",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "CNBC reported on December 7, 2026, that Vice President JD Vance urged Congress to strengthen export controls after Nvidia CEO Jensen Huang’s congressional testimony, saying the hearings demonstrated the need to keep advanced American technology away from unauthorized end users. His call ties the adm",
-          "link": "https://www.unite.ai/vance-urges-congress-to-strengthen-ai-chip-export-controls/",
-          "publishedAt": "2026-12-07"
+          "summary": "OpenAI is rolling out Skydive, a computer-control interface for ChatGPT’s macOS desktop app that the company says operates at 17 times the speed of its previous computer-use capability. The rollout covers all Pro users except those in the European Economic Area, Switzerland and the UK, plus all busi",
+          "link": "https://www.unite.ai/openai-rolls-out-skydive-for-faster-computer-control-on-macos/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "OpenAI Commits to Interoperable Context Standards for AI Agents",
+          "title": "ByteDance Seed Releases Seed3D 3.0 With Component-Level Refinement",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "OpenAI, Notion, Microsoft and NVIDIA published a joint letter on December 7, 2026, committing to standards that would let customers carry information and instructions between AI agents. The Interoperable Context initiative is a standards commitment and an invitation to join a working group, while ex",
-          "link": "https://www.unite.ai/openai-commits-to-interoperable-context-standards-for-ai-agents/",
-          "publishedAt": "2026-12-07"
+          "summary": "Jimeng web users can now use ByteDance Seed’s Seed3D 3.0 to turn reference images into detailed 3D objects and refine selected components while preserving the rest of the model. Formally released on December 14, 2026, the model adds selectable geometry precision, multi-view references and higher-res",
+          "link": "https://www.unite.ai/bytedance-seed-releases-seed3d-3-0-with-component-level-refinement/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "Vadim Solovey, Co-Founder and CEO of DoiT – Interview Series",
+          "title": "Eversheds Sutherland Plans to Deploy Leah AI in Its General Counsel’s Office",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Vadim Solovey is co-founder and CEO of DoiT, where he has worked since its founding in 2011. His career spans data centers, virtualization, and cloud computing, and he continues to write code while leading the company. His work focuses on connecting the technical realities of cloud and AI infrastruc",
-          "link": "https://www.unite.ai/vadim-solovey-co-founder-and-ceo-of-doit-interview-series/",
-          "publishedAt": "2026-12-07"
+          "summary": "A supplier sends back a contract with a clause the company rarely accepts. Someone has to spot the change, pull up the right policy and get the document in front of a lawyer who can make the call. That work often spans email, contract software and an approval queue. It is the kind of handoff Evershe",
+          "link": "https://www.unite.ai/eversheds-sutherland-leah-maestro-legal-ai/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "Linux Foundation Plans Velox Foundation After Meta Contribution",
+          "title": "Apple Keeps Siri Recap and Live Rewind in Beta as 27.3 Updates Ship",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "The Linux Foundation announced on December 7, 2026, that Meta had contributed Velox, its open-source data execution engine, and that the foundation intends to launch a dedicated Velox Foundation. The planned organization would provide neutral governance for software already used in IBM, Google Cloud",
-          "link": "https://www.unite.ai/linux-foundation-plans-velox-foundation-after-meta-contribution/",
-          "publishedAt": "2026-12-07"
+          "summary": "Apple’s December 14, 2026 27.3 software release keeps Siri Recap and Live Rewind in developer and public betas, leaving the two conversation features outside general availability for owners of compatible Apple Watch models. The free updates still expand Siri AI’s cross-app capabilities and language ",
+          "link": "https://www.unite.ai/apple-keeps-siri-recap-and-live-rewind-in-beta-as-27-3-updates-ship/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "GitHub’s Copilot Fusion Max Leads Coding Agent Index at Lower Cost",
+          "title": "Anthropic Launches Claude-Built Home Screen Widgets in Beta",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "GitHub reported on December 7, 2026 that Copilot Fusion Max earned the top score in the 17-agent Artificial Analysis Coding Agent Index v2.1: 60, at an average pay-per-token API cost of $4.13 per task in results dated December 4, 2026. Claude Code running Claude Opus 5.5 at maximum effort scored 58 ",
-          "link": "https://www.unite.ai/githubs-copilot-fusion-max-leads-coding-agent-index-at-lower-cost/",
-          "publishedAt": "2026-12-07"
+          "summary": "Pro, Max, and Ultra subscribers can generate personalized home-screen widgets with Claude on iPhone, iPad, and Android devices through a beta Anthropic released on December 14, 2026. After updating the app, users describe the desired content and visual treatment in ordinary language, then refine the",
+          "link": "https://www.unite.ai/anthropic-launches-claude-built-home-screen-widgets-in-beta/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "BoodleBox Gives Teams Shared AI Context Across Models",
+          "title": "AI Adoption Is Accelerating, but Are Businesses Actually Transforming?",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "BoodleBox Boxes let new AI chats draw on earlier conversations across models. The trade-off: everyone in a Box can see its chats and files.",
-          "link": "https://www.unite.ai/boodlebox-boxes-shared-ai-context/",
-          "publishedAt": "2026-12-07"
+          "summary": "AI has moved from the fringes of business to the mainstream remarkably quickly. What was once the preserve of technology teams and early adopters is now part of everyday working life, with employees using AI to write reports, analyse information, generate ideas and automate routine tasks. The speed ",
+          "link": "https://www.unite.ai/ai-adoption-enterprise/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "Ria Kapila, Chief AI & Product Officer at Evergent – Interview Series",
+          "title": "Kara Raises $8.2M Seed Round to Make Diamond Heat Spreaders In-House",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Ria Kapila is Chief AI &amp; Product Officer at Evergent. Her career spans engineering, product, and strategy roles at Microsoft and Amazon, including work on the Alexa developer ecosystem and Microsoft&#039;s AI platform. She focuses on building AI products that connect enterprise context with prac",
-          "link": "https://www.unite.ai/ria-kapila-chief-ai-product-officer-at-evergent-interview-series/",
-          "publishedAt": "2026-12-07"
+          "summary": "TechCrunch reported on December 14, 2026, that Kara raised an $8.2 million seed round led by Initialized Capital, with angel investors Paul Graham, Matt Bellamy and Jason Miller participating. The San Francisco startup plans to add employees and establish a U.S. facility where it can grow diamond an",
+          "link": "https://www.unite.ai/kara-raises-8-2m-seed-round-to-make-diamond-heat-spreaders-in-house/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "Hoid Raises $7.8M Seed Funding to Build AI Inference Platform",
+          "title": "CoreWeave Closes $4.3B Delayed-Draw Term Loan to Expand AI Infrastructure",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Hoid announced on December 7, 2026, that it had raised $7.8 million in total seed funding led by Inovo.vc. The AI infrastructure startup plans to expand beyond its current NVIDIA and AMD support while building a full-stack inference platform. Its agentic compiler is intended to reduce weeks of chip-",
-          "link": "https://www.unite.ai/hoid-raises-7-8m-seed-funding-to-build-ai-inference-platform/",
-          "publishedAt": "2026-12-07"
+          "summary": "CoreWeave has closed a $4.3 billion investment-grade delayed-draw term loan backed by a long-term contract with an investment-grade customer. The company’s December 14, 2026 announcement said the financing supports continued AI infrastructure expansion at scale while further lowering its weighted-av",
+          "link": "https://www.unite.ai/coreweave-closes-4-3b-delayed-draw-term-loan-to-expand-ai-infrastructure/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "Chainalysis Acquires Gen Labs to Strengthen Data Platform and Security",
+          "title": "What Should a Voice Agent Remember? Conversational Memory, Cost, and Escalation in the Enterprise",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Chainalysis announced on December 7, 2026 that it had acquired Gen Labs, a stealth-stage developer of blockchain infrastructure, and appointed its three co-founders to senior leadership roles. More than 30 engineering and product experts are also joining, expanding the technical team as Chainalysis ",
-          "link": "https://www.unite.ai/chainalysis-acquires-gen-labs-to-strengthen-data-platform-and-security/",
-          "publishedAt": "2026-12-07"
+          "summary": "Enterprise customers typically don’t only call once. Instead, they first contact your business to place an order, then often call back to change it. It’s not unusual for them to call once again when an issue arises. Although each of those calls offers an opportunity for a voice agent to improve, the",
+          "link": "https://www.unite.ai/conversational-memory-enterprise-ai-voice-agents/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "LexisNexis Risk Solutions Adds AI-Agent Detection for Insurers",
+          "title": "Perplexity Secures Major NVIDIA Support in Round at $35B Valuation",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "LexisNexis Risk Solutions announced on December 7, 2026 that insurers can now add its Know Your Agent (KYA) intelligence for detecting AI-agent-led activity to their digital identity and risk workflows. Available through ThreatMetrix for Insurance and BehavioSec, the capability classifies interactio",
-          "link": "https://www.unite.ai/lexisnexis-risk-solutions-adds-ai-agent-detection-for-insurers/",
-          "publishedAt": "2026-12-07"
+          "summary": "Perplexity’s last financing round closed at a $35 billion valuation with substantial backing from NVIDIA, cofounder and CEO Aravind Srinivas said in a year-end update on December 14, 2026. Revenue increased 4.5 times year over year while burn fell 47%, putting the financing disclosure alongside repo",
+          "link": "https://www.unite.ai/perplexity-secures-major-nvidia-support-in-round-at-35b-valuation/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "Humanoid Robot Shipments Pass 16,000 as Service Deployments Lead Growth",
+          "title": "AI Won’t Replace Financial Advisors. It Will Raise the Bar for Them.",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Counterpoint counted more than 16,000 humanoid robot shipments in Q3 2026, with customer-facing uses driving most of the added volume.",
-          "link": "https://www.unite.ai/humanoid-robot-shipments-q3-2026-service-deployments/",
-          "publishedAt": "2026-12-07"
+          "summary": "The question of whether AI will replace financial advisors overlooks how much of the job happens outside the advice itself. Advisors are responsible for helping clients make decisions based on a clear understanding of their circumstances. They also spend time on the administrative work that surround",
+          "link": "https://www.unite.ai/ai-workflow-automation-financial-advisors/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "Apify AI Turns Web Data Requests Into Scheduled Jobs",
+          "title": "Google Begins Free Gemini Agent Rollout in Four Countries",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Apify’s new Console assistant can choose a data-collection tool, run it with approval and turn the setup into a recurring job.",
-          "link": "https://www.unite.ai/apify-ai-scheduled-web-data-collection/",
-          "publishedAt": "2026-12-07"
+          "summary": "Google began a free, phased rollout of its new Gemini agent on December 14, 2026, bringing time-sensitive updates and tasks across Google apps and the web into one continuous chat. Availability is ramping up over the following days for eligible users in the United States, Canada, Australia, and Sout",
+          "link": "https://www.unite.ai/google-begins-free-gemini-agent-rollout-in-four-countries/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "Vlad Matsiiako, Co-Founder and CEO of Infisical – Interview Series",
+          "title": "Anthropic Launches Auto Model Router in Beta for Claude Enterprise",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Vlad Matsiiako is co-founder and CEO of Infisical, a security infrastructure company he started with Tony Dang and Maidul Islam after experiencing the difficulties of managing credentials while building software. His background includes work at bunq and Figma. At Infisical, he focuses on making secr",
-          "link": "https://www.unite.ai/vlad-matsiiako-co-founder-and-ceo-of-infisical-interview-series/",
-          "publishedAt": "2026-12-07"
+          "summary": "Anthropic made Auto, a model router that chooses a Claude model and effort level for each new chat, available in beta for Claude Enterprise on December 14, 2026. Administrators can enable it for an entire organization or selected custom roles in the unified Claude experience, which combines chat and",
+          "link": "https://www.unite.ai/anthropic-launches-auto-model-router-in-beta-for-claude-enterprise/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "Amodei Says Investor Made ‘Mafia-Style Threats’ Over AI Safety Bill",
+          "title": "ShopperAI Raises $9M in Latest Funding Round Led by BRM",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Anthropic CEO Dario Amodei said in a December 7, 2026, post on X that an investor made “over-the-top, mafia-style threats” during the 2024 fight over California’s SB 1047, demanding that Anthropic oppose the AI safety bill outright. He did not identify the investor. The disclosure came within a broa",
-          "link": "https://www.unite.ai/amodei-says-investor-made-mafia-style-threats-over-ai-safety-bill/",
-          "publishedAt": "2026-12-07"
+          "summary": "ShopperAI has raised $9 million in a funding round led by BRM, bringing the retail technology company’s total capital raised to $18 million. The Tel Aviv-based startup announced the round on December 14, 2026, giving new financial backing to an AI system that turns existing store-camera footage into",
+          "link": "https://www.unite.ai/shopperai-raises-9m-in-latest-funding-round-led-by-brm/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "Color Raises $10 Million in Seed Funding for an AI Assistant That Acts Before You Ask",
+          "title": "Gemini Live Begins Rollout of Parallel Tasks and Background Work",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Color raised a $10 million seed round, bringing its total funding to $12.5 million, and made its voice-first AI assistant available in the U.S. and other markets.",
-          "link": "https://www.unite.ai/color-12-5-million-seed-proactive-ai-assistant/",
-          "publishedAt": "2026-12-07"
+          "summary": "Google is rolling out a free Gemini Live upgrade that lets Android and iOS users delegate several requests during one voice conversation and have the assistant finish them after the session ends. The global rollout began on December 14, 2026, with support for more than 70 languages and dialects. The",
+          "link": "https://www.unite.ai/gemini-live-begins-rollout-of-parallel-tasks-and-background-work/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "How AI-Native Tools Are Changing the Legal Industry",
+          "title": "Jim Martindale, CEO of BlueCloud – Interview Series",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "The traditional model of legal services is struggling to keep up with what clients need today. For years, legal technology has been about making lawyers faster in particular steps: researching, drafting, and reviewing. That’s useful, but this approach is reaching its limits as clients expect legal s",
-          "link": "https://www.unite.ai/ai-native-legal-services-billable-hour/",
-          "publishedAt": "2026-12-07"
+          "summary": "Jim Martindale is CEO of BlueCloud, bringing more than 25 years of experience leading and scaling professional services and technology consulting organizations. Before joining BlueCloud, he led Globant’s enterprise platform business in North America and spent more than a decade as CEO of Navint Part",
+          "link": "https://www.unite.ai/jim-martindale-ceo-of-bluecloud-interview-series/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "Kora Security Raises $20 Million to Deploy Defensive AI for Enterprises",
+          "title": "SharkNinja Pilots Live Video and Voice AI for AutoBarista Setup",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Kora Security emerged from stealth with a $20 million seed round and a service for deploying, running, and evaluating defensive AI inside enterprise security teams.",
-          "link": "https://www.unite.ai/kora-security-20-million-seed-defensive-ai/",
-          "publishedAt": "2026-12-07"
+          "summary": "Select AutoBarista customers in the United States will be able to point a smartphone camera at their machine and ask spoken setup questions through Glimpse, the next version of SharkNinja’s Unboxing Agent, in a limited pilot launching during the week of December 14, 2026. Salesforce announced the pr",
+          "link": "https://www.unite.ai/sharkninja-pilots-live-video-and-voice-ai-for-autobarista-setup/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "Meta Makes Muse AI Agent Available Across the European Union",
+          "title": "When AI Starts Running Parts of Your Business, Who’s Really in Control?",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Meta announced on December 7, 2026 that its Muse personal AI agent is available to people aged 18 and over in the European Union. The rollout puts software that can plan and execute multi-step tasks on iOS, Android and muse.ai, with conversations also available through WhatsApp. Muse is free for mos",
-          "link": "https://www.unite.ai/meta-makes-muse-ai-agent-available-across-the-european-union/",
-          "publishedAt": "2026-12-07"
+          "summary": "There&#039;s a question I think every CEO should be asking right now, and it has surprisingly little to do with the sophistication of AI. If AI is increasingly involved in the day-to-day operation of your business, can you still confidently assert that you&#039;re in control of it? It&#039;s a quest",
+          "link": "https://www.unite.ai/enterprise-ai-governance-accountability/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "Dashlane Launches AI Advisor With Browser-Based Shadow AI Oversight",
+          "title": "Tim Grant, CEO of TensorX – Interview Series",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "Dashlane brought AI Advisor to general availability on December 7, 2026, giving Omnix administrators a conversational way to investigate credential risk and shadow AI, meaning employee use of AI tools their employer does not know about. The assistant is included with Omnix Enterprise and Omnix Crede",
-          "link": "https://www.unite.ai/dashlane-launches-ai-advisor-with-browser-based-shadow-ai-oversight/",
-          "publishedAt": "2026-12-07"
+          "summary": "Tim Grant is CEO of TensorX. His career spans financial technology and digital assets, with roles at UBS, R3, SIX Digital Exchange, and Galaxy Digital Europe. After serving as TensorX&#039;s executive chairman, he moved into the CEO role, bringing experience building infrastructure for regulated mar",
+          "link": "https://www.unite.ai/tim-grant-ceo-of-tensorx-interview-series/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "IBM Research Estimates Compute Gains From Dynamic Short Convolutions",
+          "title": "Keyfactor Adds Post-Quantum Readiness Dashboard to AgileSec",
           "source": "Unite.AI",
           "importance": "medium",
-          "summary": "IBM Research on December 7, 2026 presented dynamic short convolutions, a lightweight addition to Transformers that lets each token change how it mixes information from nearby positions. The authors’ scaling-law fits indicate lower training compute than standard Transformers at the same loss, althoug",
-          "link": "https://www.unite.ai/ibm-research-estimates-compute-gains-from-dynamic-short-convolutions/",
-          "publishedAt": "2026-12-07"
+          "summary": "Keyfactor has added a post-quantum cryptography (PQC) readiness dashboard and support for importing cryptographic bills of materials (CBOMs) to AgileSec, giving security teams one inventory for assessing quantum exposure and migration progress. The December 14, 2026 update also introduces Rapid7 and",
+          "link": "https://www.unite.ai/keyfactor-adds-post-quantum-readiness-dashboard-to-agilesec/",
+          "publishedAt": "2026-12-14"
         },
         {
-          "title": "64000 元的 FSD V14 入华实况：车技封神，但「科目一」挂科",
+          "title": "GPT-6.3 Astra 有多「惨绝人寰」，让《黑神话》制作人都「怀疑人生」？",
           "source": "爱范儿",
           "importance": "medium",
-          "summary": "特斯拉说了，这是 L2 级驾驶辅助。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "link": "https://www.ifanr.com/1699290?utm_source=rss&utm_medium=rss&utm_campaign",
-          "publishedAt": "2026-12-07"
+          "summary": "LLM is all you need.#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1701500?utm_source=rss&utm_medium=rss&utm_campaign",
+          "publishedAt": "2026-12-15"
         },
         {
-          "title": "苹果可能没有下一个 iPhone 了，但 AI 时代可以有下一个 iOS",
+          "title": "小作坊借 AI 爆改米其林，「外卖刺客」你防得住吗？",
           "source": "爱范儿",
           "importance": "medium",
-          "summary": "App 时代过去，苹果需要再革命一次#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "link": "https://www.ifanr.com/1699109?utm_source=rss&utm_medium=rss&utm_campaign",
-          "publishedAt": "2026-12-07"
+          "summary": "饭入愁肠愁更愁#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1701474?utm_source=rss&utm_medium=rss&utm_campaign",
+          "publishedAt": "2026-12-15"
         },
         {
-          "title": "iPhone 输入法的「恐怖谷」，其实一点不恐怖",
+          "title": "一瓶水能聊 23 年，为啥他们都说 AI 费水？",
           "source": "爱范儿",
           "importance": "medium",
-          "summary": "打字体验堪比打地鼠#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "link": "https://www.ifanr.com/1699083?utm_source=rss&utm_medium=rss&utm_campaign",
-          "publishedAt": "2026-12-07"
+          "summary": "少洗一次澡，多聊三千年#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1701436?utm_source=rss&utm_medium=rss&utm_campaign",
+          "publishedAt": "2026-12-15"
         },
         {
-          "title": "早报｜曝苹果拟推AI版App Store/SK海力士24GB手机内存明年或停产/法拉第未来收到退市认定",
+          "title": "为什么苹果搞 AI 不积极？苹果 CEO 特努斯回应一切",
           "source": "爱范儿",
-          "importance": "high",
-          "summary": "· 曝美国考虑限制 AI 加密研究 · Google Antigravity 周活达 500 万 · 天问二号首次取得小行星样品#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "link": "https://www.ifanr.com/1699040?utm_source=rss&utm_medium=rss&utm_campaign",
-          "publishedAt": "2026-12-07"
+          "importance": "medium",
+          "summary": "坚持理念，也要提速#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1701040?utm_source=rss&utm_medium=rss&utm_campaign",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "title": "生成时长卷到 45 秒后，可灵 4.5 Preview 决定先拼「真演技」和「大场面」",
+          "source": "爱范儿",
+          "importance": "medium",
+          "summary": "当 45 秒变成及格线之后，AI 视频迈入「成片时代」#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1701381?utm_source=rss&utm_medium=rss&utm_campaign",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "title": "《时代》年度人物的事，能叫偷书吗？",
+          "source": "爱范儿",
+          "importance": "medium",
+          "summary": "他们对于智能的理解走得太远，对于人的理解却没跟上脚步#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1700594?utm_source=rss&utm_medium=rss&utm_campaign",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "title": "实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片",
+          "source": "爱范儿",
+          "importance": "medium",
+          "summary": "百万输入 Token 只要 1 元#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1701221?utm_source=rss&utm_medium=rss&utm_campaign",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "title": "玛莎拉蒂换标尊界，究竟是谁高攀了谁？",
+          "source": "爱范儿",
+          "importance": "medium",
+          "summary": "生意，不过是各取所需。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1701143?utm_source=rss&utm_medium=rss&utm_campaign",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "title": "Bose 用一根 USB-C 线，让降噪耳机回归「即插即用」",
+          "source": "爱范儿",
+          "importance": "medium",
+          "summary": "在这个万物皆涨的年代，一根耳机线成了好体验的「最低门槛」#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1700529?utm_source=rss&utm_medium=rss&utm_campaign",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "title": "专访 Apple 谢恩伟：AI 时代，我们得重新定义「开发者」",
+          "source": "爱范儿",
+          "importance": "medium",
+          "summary": "好游戏需要好舞台#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1700882?utm_source=rss&utm_medium=rss&utm_campaign",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "title": "代码交给 GPT 6.3，脑洞留给弹幕，这届年轻人在 B 站「野生」造万物",
+          "source": "爱范儿",
+          "importance": "medium",
+          "summary": "当每一个看似离谱的小念头都能在社区里立刻收到真人的回响，创造回到了年轻人手里。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1700946?utm_source=rss&utm_medium=rss&utm_campaign",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "title": "「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件",
+          "source": "爱范儿",
+          "importance": "medium",
+          "summary": "AI 手机的先行者退场#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1700857?utm_source=rss&utm_medium=rss&utm_campaign",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "title": "iPhone 20 周年最强新品潮，苹果还藏了一款你买不到的硬件",
+          "source": "爱范儿",
+          "importance": "medium",
+          "summary": "这回能信 Siri 一次吗#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1700842?utm_source=rss&utm_medium=rss&utm_campaign",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "title": "拍照讲究天时地利人和，现在「天时」可以自己造了",
+          "source": "爱范儿",
+          "importance": "medium",
+          "summary": "当传统摄影的氙气闪光灯遇上当代计算摄影，催生了怎样的人像新物种？我们带着 vivo S70 旗舰版和人像套装来到大理，从借光、补光到造光，看看如何把「天时」掌握在自己手里。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "link": "https://www.ifanr.com/1700831?utm_source=rss&utm_medium=rss&utm_campaign",
+          "publishedAt": "2026-12-14"
         }
       ]
     }
